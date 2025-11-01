@@ -1,0 +1,154 @@
+/* ====== VARIÁVEIS DE COR ====== */
+:root {
+  --cor-primaria: #007BFF;       /* Azul principal */
+  --cor-secundaria: #6C63FF;     /* Roxo */
+  --cor-terciaria: #00C897;      /* Verde energia */
+  --cor-fundo: #F5F7FA;          /* Fundo claro */
+  --cor-escura: #1C1C1E;         /* Fundo escuro */
+  --cor-texto: #222;             /* Texto principal */
+  --cor-texto-claro: #FFF;       /* Texto branco */
+  --cor-destaque: #FFB800;       /* Amarelo destaque */
+}
+
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+/* ====== CABEÇALHO TRADICIONAL ====== */
+header {
+  background: #fff;
+  color: var(--cor-texto);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 3rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header img {
+  height: 55px;
+  border-radius: 6px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+  margin-left: 10px;
+}
+
+/* ====== MENU TRADICIONAL ====== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  color: var(--cor-texto);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Efeito de sublinhado suave ao passar o mouse */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: var(--cor-primaria);
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: var(--cor-primaria);
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  color: var(--cor-texto-claro);
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--cor-terciaria);
+  color: var(--cor-texto-claro);
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.btn:hover {
+  background: var(--cor-destaque);
+  transform: translateY(-3px);
+}
+
+/* ====== RODAPÉ ====== */
+footer {
+  background: var(--cor-escura);
+  color: var(--cor-texto-claro);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}

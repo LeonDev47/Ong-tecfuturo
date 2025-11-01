@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Voluntários | Painel TecFuturo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+
+  <!-- Navbar -->
+  <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+    <span class="navbar-brand">Painel TecFuturo</span>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="main-sidebar sidebar-dark-primary elevation-4">
+    <a href="#" class="brand-link">
+      <span class="brand-text font-weight-light">TecFuturo</span>
+    </a>
+    <div class="sidebar">
+      <nav>
+        <ul class="nav nav-pills nav-sidebar flex-column">
+          <li class="nav-item"><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Dashboard</a></li>
+          <li class="nav-item"><a href="posts.html" class="nav-link"><i class="fas fa-blog"></i> Blog</a></li>
+          <li class="nav-item"><a href="atividades.html" class="nav-link"><i class="fas fa-tools"></i> Atividades</a></li>
+          <li class="nav-item"><a href="depoimentos.html" class="nav-link"><i class="fas fa-comments"></i> Depoimentos</a></li>
+          <li class="nav-item"><a href="usuarios.html" class="nav-link"><i class="fas fa-users"></i> Usuários</a></li>
+          <li class="nav-item"><a href="voluntarios.html" class="nav-link active"><i class="fas fa-hands-helping"></i> Voluntários</a></li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Content -->
+  <div class="content-wrapper">
+    <section class="content-header">
+      <h1>Gerenciar Voluntários</h1>
+    </section>
+
+    <section class="content">
+      <table class="table table-bordered table-striped">
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Área de Interesse</th>
+            <th>Mensagem</th>
+            <th>Status</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fernanda Silva</td>
+            <td>fernanda@email.com</td>
+            <td>Instrutor</td>
+            <td>Quero ajudar com aulas de programação.</td>
+            <td><span class="badge badge-warning">Pendente</span></td>
+            <td>
+              <button class="btn btn-success btn-sm">Aprovar</button>
+              <button class="btn btn-danger btn-sm">Excluir</button>
+            </td>
+          </tr>
+          <!-- Mais voluntários aqui -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer text-center">
+    <strong>&copy; 2025 TecFuturo.</strong> Todos os direitos reservados.
+  </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+</body>
+</html>
